@@ -2,6 +2,7 @@ package com.iago.orders.controller;
 
 import com.iago.orders.model.Order;
 import com.iago.orders.repository.OrderRepository;
+import org.springframework.lang.NonNull;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -24,7 +25,7 @@ public class OrdersController {
 
     // POST /orders → crea una order en la BD
     @PostMapping
-    public Order createOrder(@RequestBody Order order) {
+    public Order createOrder(@RequestBody @NonNull Order order) {
         return orderRepository.save(order);
     }
 }
