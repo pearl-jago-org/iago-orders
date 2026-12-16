@@ -10,7 +10,7 @@
     <name>iago-orders</name>
     <description>Microservicio Java Spring Boot para ECS</description>
 
-    <parent>
+   <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
         <version>4.0.10</version>
@@ -33,10 +33,10 @@
     </dependencyManagement>
 
     <dependencies>
-        <!-- Starter web (debe ir aquí, no en dependencyManagement) -->
+        <!-- Starter web actualizado a la nomenclatura de Spring Boot 4 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <artifactId>spring-boot-starter-webmvc</artifactId>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -56,9 +56,10 @@
             <version>42.7.12</version>
             <scope>runtime</scope>
         </dependency>
+        <!-- Starter oficial de Flyway necesario en Spring Boot 4 -->
         <dependency>
-            <groupId>org.flywaydb</groupId>
-            <artifactId>flyway-core</artifactId>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-flyway</artifactId>
         </dependency>
         <dependency>
             <groupId>org.flywaydb</groupId>
